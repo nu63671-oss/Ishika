@@ -3,36 +3,21 @@ import React, { useState, useEffect } from 'react';
 const AnimatedImageGrid: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   
-  const images = [
+  const videos = [
     {
-      src: "https://images.unsplash.com/photo-1518621012118-696072aa579a?w=400&h=400&fit=crop",
-      caption: "You Made My Dreams Come True",
+      src: "/WhatsApp Video 2026-01-08 at 9.51.00 PM(1).mp4",
+      caption: "Our Beautiful Moments",
       delay: 0
     },
     {
-      src: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&h=400&fit=crop",
-      caption: "Every Moment With You",
+      src: "/WhatsApp Video 2026-01-08 at 9.51.00 PM.mp4",
+      caption: "Together Forever",
       delay: 0.2
     },
     {
-      src: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&h=400&fit=crop",
-      caption: "Forever In My Heart",
+      src: "/WhatsApp Video 2026-01-08 at 9.51.02 PM.mp4",
+      caption: "My Love For You",
       delay: 0.4
-    },
-    {
-      src: "https://images.unsplash.com/photo-1516589091380-5d8e87df6999?w=400&h=400&fit=crop",
-      caption: "You Are My Everything",
-      delay: 0.6
-    },
-    {
-      src: "https://images.unsplash.com/photo-1518197336700-b6e7d83b5b93?w=400&h=400&fit=crop",
-      caption: "Love Beyond Words",
-      delay: 0.8
-    },
-    {
-      src: "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=400&h=400&fit=crop",
-      caption: "Beautiful Like You",
-      delay: 1.0
     }
   ];
 
@@ -77,19 +62,22 @@ const AnimatedImageGrid: React.FC = () => {
       </div>
 
       <div className="image-grid">
-        {images.map((image, index) => (
+        {videos.map((video, index) => (
           <div
             key={index}
             className={`grid-item ${hoveredIndex === index ? 'hovered' : ''}`}
-            style={{ animationDelay: `${image.delay}s` }}
+            style={{ animationDelay: `${video.delay}s` }}
             onMouseEnter={() => setHoveredIndex(index)}
             onMouseLeave={() => setHoveredIndex(null)}
           >
             <div className="image-container">
-              <img
-                src={image.src}
-                alt={image.caption}
+              <video
+                src={video.src}
                 className="grid-image"
+                autoPlay
+                loop
+                muted
+                playsInline
               />
               <div className="image-overlay">
                 <div className="image-hearts">
@@ -97,7 +85,7 @@ const AnimatedImageGrid: React.FC = () => {
                   <span className="heart-2">💖</span>
                   <span className="heart-3">💕</span>
                 </div>
-                <p className="image-caption">{image.caption}</p>
+                <p className="image-caption">{video.caption}</p>
               </div>
             </div>
             <div className="item-border"></div>
@@ -107,7 +95,7 @@ const AnimatedImageGrid: React.FC = () => {
 
       <div className="grid-message">
         <p className="romantic-message">
-          Every picture tells our story, every moment is a treasure 💕
+          Every moment with you is magical 💕
         </p>
       </div>
     </div>

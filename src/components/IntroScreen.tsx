@@ -38,9 +38,9 @@ const IntroScreen: React.FC<IntroScreenProps> = ({ onEnter }) => {
       {/* Intro Content */}
       <div className="intro-content">
         <h1 className="intro-title">
-          Something Special
+          Happy Birthday
           <br />
-          <span className="intro-subtitle">Awaits You</span>
+          <span className="intro-subtitle">Babygirl</span>
         </h1>
         
         <button 

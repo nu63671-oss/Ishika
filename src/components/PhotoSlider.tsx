@@ -36,7 +36,7 @@ const PhotoSlider = () => {
 
   return (
     <div className="photo-slider-container">
-      <h2 className="slider-title">Our Beautiful Memories</h2>
+      <h2 className="slider-title">Beautiful Moments</h2>
       <div className="slider-wrapper">
         <div className="slider-content">
           <div className="photo-frame">

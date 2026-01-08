@@ -55,11 +55,11 @@ const SurpriseModal: React.FC<SurpriseModalProps> = ({ isOpen, onClose }) => {
         <div className={`handwritten-letter ${showLetter ? "show" : ""}`}>
           <div className="letter-paper">
             <div className="letter-header">
-              <h2 className="handwritten-title">My Dearest Love</h2>
+              <h2 className="handwritten-title">My Dearest Ishika</h2>
             </div>
             <div className="handwritten-content">
               <p className="handwritten-line">
-                Every moment with you feels like magic...
+                Happy Birthday to my beautiful girl...
               </p>
               <p className="handwritten-line">
                 You are the light that brightens my darkest days,
@@ -73,10 +73,13 @@ const SurpriseModal: React.FC<SurpriseModalProps> = ({ isOpen, onClose }) => {
               <p className="handwritten-line">
                 I love you more than words can express.
               </p>
+              <p className="handwritten-line">
+                Thank you for being mine, today and always.
+              </p>
               <div className="handwritten-signature">
                 Forever yours,
                 <br />
-                <span className="signature-name">Your Love</span>
+                <span className="signature-name">Nukul 💕</span>
               </div>
             </div>
           </div>
